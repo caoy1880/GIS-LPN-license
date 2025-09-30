@@ -5,7 +5,7 @@ import plotly.graph_objects as go
 
 # ========== CONFIG ==========
 st.set_page_config(layout="wide")
-FILE_PATH = "data/RN Gender.xlsx"
+FILE_PATH = "data/LPN Gender.xlsx"
 YEARS = list(range(2020, 2024))
 
 # ========== SIDEBAR ==========
